@@ -149,13 +149,3 @@ BL.EN.U4CSE22009_team_7/
 ![C++](https://img.shields.io/badge/Firmware-C%2B%2B-blue?style=flat-square)
 
 ---
-
-## 👨‍💻 Author
-
-**Aditya Elango**  
-Team 7 — BL.EN.U4CSE22009  
-Department of Computer Science & Engineering
-
----
-
-*BioFlex — Bridging the gap between technology and accessible rehabilitation.*
